@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAIRO — Gaming &amp; Anime Creator</title>
+  <style>
+    :root {
+      --bg: #080a0f;
+      --card: #121622;
+      --card-hover: #192032;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #a855f7;
+      --accent-glow: rgba(168, 85, 247, 0.35);
+      --border: #23293d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #18102b 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 36px 18px 60px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 480px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .profile {
+      text-align: center;
+      display: grid;
+      gap: 10px;
+      justify-items: center;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #a855f7, #38bdf8);
+      display: grid;
+      place-items: center;
+      font-size: 2rem;
+      font-weight: 900;
+      color: #080a0f;
+      box-shadow: 0 0 28px var(--accent-glow);
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #d8b4fe;
+      background: rgba(168, 85, 247, 0.14);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      letter-spacing: 0.4px;
+    }
+
+    .bio {
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 380px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 10px;
+      text-align: center;
+    }
+
+    .stats strong {
+      display: block;
+      font-size: 1.1rem;
+      color: var(--text);
+    }
+
+    .stats span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .links {
+      display: grid;
+      gap: 12px;
+    }
+
+    .link-btn {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 15px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .link-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: var(--card-hover);
+    }
+
+    .link-btn small {
+      display: block;
+      font-weight: 400;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .featured {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .featured h2 {
+      font-size: 1rem;
+      color: #d8b4fe;
+    }
+
+    .featured p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .cta {
+      display: inline-block;
+      text-align: center;
+      background: var(--accent);
+      color: #080a0f;
+      font-weight: 800;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+
+    .cta:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    footer a {
+      color: #d8b4fe;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="wrap">
+    <div class="profile">
+      <div class="avatar">K</div>
+      <span class="badge">Gaming &amp; Edits</span>
+      <h1>@KairoEdits</h1>
+      <p class="bio">Mobile gameplay, anime edits, and clean setups. New videos every week.</p>
+    </div>
+
+    <div class="stats">
+      <div><strong>12K+</strong><span>Subscribers</span></div>
+      <div><strong>450K</strong><span>Total Views</span></div>
+      <div><strong>Daily</strong><span>Clips</span></div>
+    </div>
+
+    <div class="links">
+      <a href="#featured" class="link-btn">
+        <div>YouTube Channel<small>Watch latest edits &amp; highlights</small></div>
+        <span>→</span>
+      </a>
+
+      <a href="#featured" class="link-btn">
+        <div>Discord Server<small>Join the squad &amp; community</small></div>
+        <span>→</span>
+      </a>
+
+      <a href="#featured" class="link-btn">
+        <div>TikTok / Shorts<small>Fast daily gaming clips</small></div>
+        <span>→</span>
+      </a>
+    </div>
+
+    <div class="featured" id="featured">
+      <h2>Want a Bio Page Like This?</h2>
+      <p>Custom dark-mode link hub built fast for YouTubers, gamers, and creators.</p>
+      <a href="https://yagamiwebdev.github.io/creatorportfolio/" class="cta">Built by Yagami.Studio →</a>
+    </div>
+
+    <footer>
+      Demo site by <a href="https://yagamiwebdev.github.io/creatorportfolio/">Yagami.Studio</a>
+    </footer>
+  </main>
+
+</body>
+</html>
